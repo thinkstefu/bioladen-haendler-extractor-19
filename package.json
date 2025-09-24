@@ -1,0 +1,13 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "3.5.0",
+  "description": "Frame-aware extractor: searches inside iframes; GET-first + robust form fallback; DETAILS modal + card parsing; city-center prioritized PLZ.",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.47.2"
+  }
+}

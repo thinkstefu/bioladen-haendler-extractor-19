@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "bioladen-haendler-extractor",
+  "title": "Weiling/bioladen* Händler-Extractor (iframe/Frame fix)",
+  "version": "3.5.0",
+  "description": "Erkennt Suchergebnisse in iframes und scrapt im passenden Frame; behält GET+Form-Fallback und DETAILS/Card-Parsing bei.",
+  "dockerfile": "./Dockerfile"
+}
